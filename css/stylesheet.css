@@ -1,0 +1,12 @@
+@font-face {
+    font-family: '10891';
+    src: url('../fonts/10891.eot');
+    src: local('10891'), local('10891'),
+url('../fonts/10891.eot#iefix') format('embedded-opentype'),
+url('../fonts/10891.woff2') format('woff2'),
+url('../fonts/10891.woff') format('woff'),
+url('../fonts/10891.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
